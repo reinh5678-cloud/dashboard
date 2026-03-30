@@ -1,6 +1,6 @@
 # Dashboard Interactivo para Analisis de Ventas
 
-# Descripcion
+## Descripcion
 Este proyecto consiste en el desarrollo de un dashboard interactivo en Power BI para analizar el rendimiento comercial de una tienda minorista. A partir de un conjunto de datos de ventas, se construyo una solucion visual orientada a identificar productos destacados, categorias con mayor facturacion, comportamiento mensual de ingresos y desempeño por sede.
 
 ## Objetivo del proyecto
